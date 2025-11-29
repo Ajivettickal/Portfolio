@@ -1,0 +1,141 @@
+.content-div {
+   display: flex;
+   flex-wrap: wrap; /* enable wrapping for small screens */
+   justify-content: center;
+   margin: auto;
+   padding: 30px;
+}
+
+.content-0 {
+   margin-right: auto;
+   text-align: center;
+   display: flex;
+   justify-content: center;
+   flex: 1;
+}
+
+.content-0-1 {
+   text-align: center;
+   margin: auto;
+   padding: 40px;
+   display: flex;
+   flex-direction: column;
+   width: 80%;
+   background-color: rgba(255, 255, 255, 0.1);
+   backdrop-filter: blur(5px);
+   -webkit-backdrop-filter: blur(5px);
+   border: 1px solid rgba(255, 255, 255, 0.3);
+   border-radius: 15px;
+}
+
+#span-hello {
+   color: Gold;
+   text-align: left;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-style: italic;
+   font-weight: 700;
+   font-size: 3rem;
+   text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+#span-2 {
+   color: #F5F5F5;
+   font-size: 1.6rem;
+   line-height: 1.2;
+   text-align: left;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.content-1 {
+   margin:20px auto;
+   max-width: max-content;
+   display: flex;
+   padding: 5px;
+}
+
+#myphoto {
+   border-radius: 300px;
+   background-color: rgba(240, 15, 15, 0.523);
+   margin: 10px;
+   padding: 10px;
+   width: 350px;
+   height: auto;
+}
+#contact-div{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+   
+   
+}
+.contact-head-line::after{
+   content: attr(data-desktop);
+   color: gold;
+   border-bottom: 2px solid red;
+   font-size: 30px;
+   font-weight: bolder;
+   
+}
+#contact-detail-div{
+   margin: 10px;
+   padding: 10px;
+ 
+}
+.icons{
+   display: block;
+   color: goldenrod;
+   text-decoration: none;
+   
+   width: max-content;
+}
+.icons:hover{
+   color: black;
+   background-color: #F5F5F5;
+   border: 2px solid white;
+   border-radius: 5px;
+   padding: 5px;
+   transform: scale(1.1);
+}
+
+
+/* 🌐 Mobile Responsiveness */
+@media (max-width: 768px) {
+   .content-div {
+      flex-direction: column;
+      align-items: center;
+      display: flex;
+      
+   }
+
+   .content-0-1 {
+      width: 100%;
+      padding: 20px;
+   }
+
+   #span-hello {
+      font-size: 2.5rem;
+      text-align: left;
+      margin-bottom: 20px;
+   }
+
+   #span-2 {
+      font-size: 1.4rem;
+      text-align: left;
+      
+   }
+
+   #myphoto {
+      width:90%;
+      background: rgba(0, 0, 255, 0.416);
+      margin: 0;
+      padding: none;
+   }
+
+   .content-1 {
+      margin:0;
+   }
+   .contact-head-line::after{
+      content: attr(data-mobile);
+
+   }
+}

@@ -1,0 +1,120 @@
+body {
+    background-image: url('../Components/Assets/photo-1531297484001-80022131f5a1.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.home-1 {
+    background-color: rgb(46, 70, 91);
+    display: flex;
+    flex-wrap: wrap; /* allows items to wrap on smaller screens */
+    width: 100%;
+
+    align-items: center;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.logo-icon {
+    color: red;
+    font-size: 40px;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    color: red;
+    font-size: 28px;
+}
+
+.nav-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+
+.nav-li {
+    margin: 10px 20px;
+    padding: 10px;
+    color: rgb(221, 221, 237);
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Hover effects */
+#nav-home:hover,
+#nav-about:hover,
+#nav-contact:hover,
+#nav-projects:hover {
+    border-bottom: 4px solid red;
+    transition: 0.5s;
+}
+
+#nav-cv {
+    border: 1px solid white;
+}
+
+#nav-cv:hover {
+    border: 1px solid white;
+    background-color: aqua;
+    color: black;
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+.nav-Link {
+    text-decoration: none;
+    color: inherit;
+}
+
+#nav-a {
+    text-decoration: none;
+    color: black;
+}
+
+/* 🌐 Mobile Responsiveness */
+@media (max-width: 768px) {
+    .logo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-icon {
+        font-size: 30px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+    .nav-li {
+        font-size: 16px;
+        margin: 8px;
+    }
+
+    .home-1 {
+        flex-direction: column;
+        text-align: center;
+    }
+}

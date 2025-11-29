@@ -1,0 +1,147 @@
+
+
+@keyframes onScroll {
+    from{
+        opacity: 0;
+        transform:translateX(-7000px) ;
+    }
+        to{opacity: 2;
+        transform: translateX(0px);
+    }
+    
+}
+
+#project-heading{
+    display: flex;
+}
+#project-heading h2{
+    color: gold;
+    border-bottom:4px solid red ;
+    padding: 20px;
+    margin: auto;
+    font-size: 30px;
+
+}
+#projects{
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto;
+
+}
+#project-1{
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+}
+.projects{
+    animation: onScroll 10s ease-in;
+    animation-delay: 0.5s;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40% ;
+
+    
+}#project-1-jmade{
+    background-color: rgba(240, 248, 255, 0.452);
+    padding:0px 20px;
+}
+#project-1-jmade:hover{
+    background-color: white;
+    
+}
+#project-jmade-pic{
+    margin-left: auto;
+    display: flex;
+}
+#jmade-pic{
+    width: 450px;
+    height: 300px;
+    margin: auto 10px;
+   
+}
+.tech{
+    line-height: .2;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+#project-2{
+    display: flex;
+    margin: 20px auto;
+    width: 90%;
+}
+#project-2-img-div{
+    display: flex;
+   
+}
+
+#project-2-pics{
+    width: 500px;
+    height: 300px;
+    margin: auto 10px;
+
+}
+#project-2-details{
+    background-color: rgba(240, 248, 255, 0.368);
+    padding: 20px;
+}
+#project-2-details:hover{
+    background-color: white;
+}
+.tech-used{
+    margin: 10px;
+}
+
+#project-3{
+    display: flex;
+    padding: 10px;
+    width: 90%;
+    margin: 20px auto;
+}
+#project-3-img-div{
+    display: flex;
+}
+
+#project-3-pics{
+   
+        width: 500px;
+        height: 300px;
+        margin: auto ;
+}
+#project-3-details{
+    padding: 10px;
+    background-color: rgba(240, 248, 255, 0.323);
+    margin: 20px;
+}
+#project-3-details:hover{
+    background-color: white;
+}
+.details{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+.heading{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}.list{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+
+}
+@media (max-width : 768px) {
+    #projects{
+        background: #000;
+        margin: 0;
+        padding: 0;
+        border: 1px solid white;
+    }
+    #project-1{
+        display: block;
+        padding: 10px;
+        background-color: rgba(240, 255, 255, 0.418);
+        border: 2px solid rgba(255, 0, 0, 0.413);
+    }
+    .tech-used{
+    
+    }
+    #jmade-pic{
+        width: 95%;
+        height: auto;
+    }
+}
